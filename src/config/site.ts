@@ -326,6 +326,13 @@ const site: SiteConfig = {
             anamneseLink: true,
           },
           {
+            id: "pacote-protocolo-personalizado",
+            name: "Pacote de 4 Sessões com Protocolo Personalizado",
+            description:
+              "Plano de cuidado contínuo para o couro cabeludo e os fios, com avaliação, técnicas e ativos escolhidos para as suas necessidades e acompanhamento ao longo de 4 sessões.",
+            price: 1000,
+          },
+          {
             id: "microagulhamento-exossomos",
             name: "Microagulhamento + Exossomos",
             description:
