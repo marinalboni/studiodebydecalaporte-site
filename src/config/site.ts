@@ -469,6 +469,37 @@ const site: SiteConfig = {
           },
         ],
       },
+      {
+        id: "unhas",
+        title: "Unhas",
+        intro: "Os serviços de unhas são feitos por manicure parceira de confiança da Andréa, que vem ao studio com hora marcada.",
+        items: [
+          {
+            id: "mao",
+            name: "Mão",
+            description: "Cuidado das unhas das mãos, com esmaltação tradicional.",
+            price: 40,
+          },
+          {
+            id: "pe",
+            name: "Pé",
+            description: "Cuidado das unhas dos pés, com esmaltação tradicional.",
+            price: 50,
+          },
+          {
+            id: "mao-gel",
+            name: "Mão com Esmaltação em Gel",
+            description: "Cuidado das unhas das mãos, com esmaltação em gel.",
+            price: 70,
+          },
+          {
+            id: "pe-gel",
+            name: "Pé com Esmaltação em Gel",
+            description: "Cuidado das unhas dos pés, com esmaltação em gel.",
+            price: 80,
+          },
+        ],
+      },
     ],
   },
 
