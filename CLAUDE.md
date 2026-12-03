@@ -44,7 +44,7 @@ Client website for **Studio Dé by Andréa Laporte** (Andréa, known as "Deca"),
 - Hours: seg–sex 08:00–20:00 · sáb–dom 09:00–18:00 · atendimento exclusivo com hora marcada
 - Google Business Profile share link ("Como chegar"): https://share.google/k3QyXdKDiWl5m0CNh
 - Price range: $$
-- Services: two categories, **Terapia capilar** (11, with "Terapia Capilar Personalizada" featured, "Sob avaliação") then **Beleza** (9). Prices are in `site.ts`.
+- Services: two categories, **Terapia capilar** (11, with "Terapia Capilar Personalizada" featured, "Sob avaliação") then **Beleza** (10). Prices are in `site.ts`.
 
 ## Pages
 
@@ -93,6 +93,9 @@ Client website for **Studio Dé by Andréa Laporte** (Andréa, known as "Deca"),
 
 ### 2026-10-23
 - Beleza service "Corte Feminino" renamed to "Corte Terapêutico" (id `corte-terapeutico`). Description and price (R$ 120) unchanged.
+
+### 2026-12-03
+- Beleza: "Maquiagem Profissional" replaced by Maquiagem Expressa (R$ 119), Glow (R$ 149) and de Festa (R$ 179). "Penteado + Maquiagem" removed. Corte Terapêutico: new description, R$ 150. Penteado: "a partir de" R$ 179.
 
 ## Decisions made
 
